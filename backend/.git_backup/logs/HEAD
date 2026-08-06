@@ -1,0 +1,10 @@
+0000000000000000000000000000000000000000 b4ee52a1dc675ccfbbd12a0faa037b3c61b139b8 Srijan Shrivastava <srijanshrivastava6261346@gmail.com> 1785922694 +0530	commit (initial): Initial backend with discovery service
+b4ee52a1dc675ccfbbd12a0faa037b3c61b139b8 660febb12ae9658f361e369b1127decef2582c6e Srijan Shrivastava <srijanshrivastava6261346@gmail.com> 1785991452 +0530	commit: Sprint 3: Add async fetch service
+660febb12ae9658f361e369b1127decef2582c6e bce2c9b779b3a64356b3cfbc8b0ea38d8751468d Srijan Shrivastava <srijanshrivastava6261346@gmail.com> 1785992962 +0530	commit: Sprint 4: Add HTML extraction service
+bce2c9b779b3a64356b3cfbc8b0ea38d8751468d a3eb090a0218c8c94e1012b04a178c67b88202cd Srijan Shrivastava <srijanshrivastava6261346@gmail.com> 1785993699 +0530	commit: Sprint 4: ARCHITECTURE.MD FILE UPDATE
+a3eb090a0218c8c94e1012b04a178c67b88202cd 0e4a0fd58ba00a3057d3faa88781376d9a5935e9 Srijan Shrivastava <srijanshrivastava6261346@gmail.com> 1785994952 +0530	commit: Add PageScore model and scoring package
+0e4a0fd58ba00a3057d3faa88781376d9a5935e9 9f21eb886e912d768c7887fdaf09a109a360adf1 Srijan Shrivastava <srijanshrivastava6261346@gmail.com> 1785996963 +0530	commit: Sprint 5: Implement deterministic GEO scoring engine
+9f21eb886e912d768c7887fdaf09a109a360adf1 0000000000000000000000000000000000000000 Srijan Shrivastava <srijanshrivastava6261346@gmail.com> 1785997311 +0530	Branch: renamed refs/heads/main to refs/heads/main
+9f21eb886e912d768c7887fdaf09a109a360adf1 9f21eb886e912d768c7887fdaf09a109a360adf1 Srijan Shrivastava <srijanshrivastava6261346@gmail.com> 1785997311 +0530	Branch: renamed refs/heads/main to refs/heads/main
+9f21eb886e912d768c7887fdaf09a109a360adf1 89a60e212b6ba2f5117e5781736751a5903c55a7 Srijan Shrivastava <srijanshrivastava6261346@gmail.com> 1786013934 +0530	commit: feat: implement Sprint 6 LLM analysis and report generation pipeline
+89a60e212b6ba2f5117e5781736751a5903c55a7 c8df85ecd3a7362dea64a336f616a32511a4a8d9 Srijan Shrivastava <srijanshrivastava6261346@gmail.com> 1786035247 +0530	commit: Final backend changes

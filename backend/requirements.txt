@@ -1,0 +1,20 @@
+# --- Web framework ---------------------------------------------------------
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# --- HTTP client (for future crawling) --------------------------------------
+httpx==0.28.1
+
+# --- HTML / content extraction (for future crawling; unused today) ---------
+beautifulsoup4==4.12.3
+trafilatura==1.12.2
+extruct==0.18.0
+lxml==5.3.0
+
+# --- LLM analysis (Sprint 6: LLMAnalysisService) ----------------------------
+google-genai==1.2.0
+
+# --- Dev / tooling -----------------------------------------------------------
+python-dotenv==1.0.1

@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  GEO Insight design tokens.
+
+  Palette rationale: GEO Insight audits how well a site is *read* by AI
+  engines, so the palette leans technical/instrumental rather than
+  "warm SaaS marketing site" -- a deep ink-navy surface (not pure black),
+  a signal-teal accent standing in for machine-legible content, and a
+  violet "citation" accent for anything relating to how an AI engine
+  would quote/reference the page.
+*/
+
+@layer base {
+  :root {
+    --background: 213 29% 6%;       /* #0B0F14 */
+    --foreground: 210 28% 93%;      /* #E8EDF2 */
+
+    --surface: 218 31% 10%;         /* #121822 */
+    --surface-2: 218 30% 15%;       /* #1A2230 */
+    --border: 217 25% 18%;          /* #232C3A */
+
+    --muted: 218 31% 10%;
+    --muted-foreground: 212 14% 60%; /* #8A97A6 */
+
+    --signal: 171 77% 64%;          /* #5EEAD4 */
+    --signal-foreground: 171 78% 7%; /* #04201C */
+
+    --citation: 255 92% 76%;        /* #A78BFA */
+
+    /* shadcn/ui compatibility mappings */
+    --card: 218 31% 10%;
+    --card-foreground: 210 28% 93%;
+    --primary: 171 77% 64%;
+    --primary-foreground: 171 78% 7%;
+    --secondary: 218 30% 15%;
+    --secondary-foreground: 210 28% 93%;
+    --destructive: 0 72% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --input: 217 25% 18%;
+    --ring: 171 77% 64%;
+
+    --radius: 0.625rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+/* Subtle grid texture used behind the hero -- evokes a "scanned document" feel
+   without resorting to a stock gradient blob. */
+.bg-grid {
+  background-image:
+    linear-gradient(to right, hsl(var(--border) / 0.5) 1px, transparent 1px),
+    linear-gradient(to bottom, hsl(var(--border) / 0.5) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
