@@ -276,5 +276,3 @@ Audit Orchestrator	✅
 REST API	✅
 Frontend Integration	✅
 License
-
-Created as part of the Phaze AI Product Developer Take-Home Assignment.
